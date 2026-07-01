@@ -17,26 +17,34 @@ const thaiIdentity = {
 const projectDetails = {
   geminiTts: {
     overview: {
-      en: 'Temporary overview — replace this with verified context about the internship project, its purpose, and scope.',
-      th: 'ภาพรวมชั่วคราว — แทนที่ด้วยข้อมูลจริงเกี่ยวกับโปรเจกต์ฝึกงาน จุดประสงค์ และขอบเขตของงาน',
+      en: 'Gemini TTS is a web-based AI text-to-speech feature developed for BOTNOI Voice. It allows users to turn text into speech, choose a model, language, and voice, adjust voice settings, and manage generated audio in one interface.',
+      th: 'Gemini TTS เป็นฟีเจอร์แปลงข้อความเป็นเสียงด้วย AI บนเว็บของ BOTNOI Voice ใช้สำหรับสร้างเสียงจากข้อความ โดยผู้ใช้สามารถเลือกโมเดล ภาษา และเสียง ปรับการตั้งค่าต่าง ๆ รวมถึงจัดการไฟล์เสียงที่สร้างไว้ได้ในที่เดียว',
     },
     role: {
-      en: 'Temporary role description — add your actual responsibilities and contribution to the project.',
-      th: 'คำอธิบายบทบาทชั่วคราว — เพิ่มหน้าที่และสิ่งที่คุณมีส่วนร่วมในโปรเจกต์ตามความเป็นจริง',
+      en: 'During my internship at BOTNOI, I contributed to improving the existing Gemini TTS interface. I refined layouts and UI components, improved visual consistency, reviewed the overall user experience, and worked with the development team to make focused improvements to the product.',
+      th: 'ระหว่างฝึกงานที่ BOTNOI ผมได้ช่วยปรับปรุง UI เดิมของ Gemini TTS ทั้งการปรับเลย์เอาต์ อัปเดตคอมโพเนนต์ และทำให้หน้าตาโดยรวมสอดคล้องกันมากขึ้น นอกจากนี้ ผมยังได้ทบทวนประสบการณ์ใช้งานในภาพรวมและทำงานร่วมกับทีมพัฒนาเพื่อปรับรายละเอียดต่าง ๆ ของผลิตภัณฑ์',
     },
     keyFeatures: [
       {
-        en: 'Placeholder feature — replace this with a verified project feature.',
-        th: 'ฟีเจอร์ชั่วคราว — แทนที่ด้วยฟีเจอร์จริงของโปรเจกต์',
+        en: 'Refined the AI model and language selection interface to make the settings clearer and easier to use.',
+        th: 'ปรับหน้าเลือกโมเดล AI และภาษา ให้ตั้งค่าได้ง่ายขึ้น',
+      },
+      {
+        en: 'Added point usage information to the Generate button so users can clearly see the required points before generating audio.',
+        th: 'เพิ่มการแสดงจำนวนพอยต์บนปุ่ม Generate เพื่อให้รู้ว่าต้องใช้กี่พอยต์ก่อนสร้างเสียง',
+      },
+      {
+        en: 'Improved the header styling and reviewed the overall interface to create a more consistent user experience.',
+        th: 'ปรับสีของ Header และช่วยเก็บรายละเอียดของหน้าเว็บให้ภาพรวมดูเข้ากันมากขึ้น',
       },
     ],
     challenges: {
-      en: 'Temporary challenge notes — add a real technical or workflow challenge when the case study is ready.',
-      th: 'ข้อมูลความท้าทายชั่วคราว — เพิ่มปัญหาด้านเทคนิคหรือขั้นตอนการทำงานจริงเมื่อเนื้อหาพร้อม',
+      en: 'The biggest challenge was getting used to working in a real development environment. It was different from what I had learned in school, and I needed time to understand an existing codebase, the project structure, and how the team worked together. Once I became more familiar with the workflow, I felt more confident contributing to the project.',
+      th: 'ความท้าทายหลักคือการปรับตัวให้เข้ากับการทำงานจริง ซึ่งค่อนข้างต่างจากที่เคยเรียนในมหาวิทยาลัย ช่วงแรกผมต้องใช้เวลาทำความเข้าใจโค้ดเดิม โครงสร้างโปรเจกต์ และวิธีทำงานร่วมกันของทีม พอเริ่มคุ้นกับขั้นตอนการทำงานมากขึ้น ผมก็มั่นใจและช่วยงานในโปรเจกต์ได้มากขึ้น',
     },
     learning: {
-      en: 'Temporary learning notes — replace this with the lessons you can confirm from the project.',
-      th: 'ข้อมูลการเรียนรู้ชั่วคราว — แทนที่ด้วยสิ่งที่ได้เรียนรู้จากโปรเจกต์ตามความเป็นจริง',
+      en: 'Working on a real project taught me a lot more than I expected. I learned how to understand an existing project before making changes, work together with the team, and gradually adapt to a real development environment. This experience gave me a better understanding of what real software development is like, both technically and as a team.',
+      th: 'การได้ทำงานกับโปรเจกต์จริง ทำให้ผมได้เรียนรู้อะไรมากกว่าที่คิด ทั้งการทำความเข้าใจระบบที่มีอยู่แล้ว การทำงานร่วมกับทีม และการค่อย ๆ ปรับตัวเข้ากับรูปแบบการทำงานจริง ประสบการณ์ครั้งนี้ทำให้ผมเข้าใจมากขึ้นว่าการพัฒนาซอฟต์แวร์ไม่ได้มีแค่การเขียนโค้ด แต่ยังรวมถึงการสื่อสาร การรับฟังความคิดเห็น และการทำงานร่วมกับคนอื่นเพื่อให้โปรเจกต์เดินหน้าไปด้วยกัน',
     },
     links: {
       github: null,
@@ -178,10 +186,10 @@ export const portfolio: PortfolioData = {
         th: 'โปรเจกต์ฝึกงาน',
       },
       description: {
-        en: 'Placeholder description — add a concise overview of the internship project, its purpose, and your contribution.',
-        th: 'คำอธิบายชั่วคราว — เพิ่มภาพรวมสั้น ๆ เกี่ยวกับโปรเจกต์ฝึกงาน จุดประสงค์ และสิ่งที่คุณมีส่วนร่วม',
+        en: 'During my internship at BOTNOI, I contributed to improving the existing Gemini TTS interface. My work focused on refining the UI, improving usability, and making the overall experience more consistent.',
+        th: 'ระหว่างฝึกงานที่ BOTNOI ผมมีส่วนร่วมในการปรับปรุง UI เดิมของ Gemini TTS โดยเน้นการเก็บรายละเอียดของ UI ให้ใช้งานง่ายขึ้น และทำให้ภาพรวมของหน้าเว็บดูเข้ากันมากขึ้น',
       },
-      techStack: ['Tech stack pending'],
+      techStack: ['Angular', 'TypeScript', 'Tailwind CSS'],
       status: 'completed',
       preview: 'audio',
       detailHref: '#project-gemini-tts',

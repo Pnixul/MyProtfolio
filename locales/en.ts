@@ -75,8 +75,8 @@ export default {
     },
   },
   projectDetails: {
-    title: 'Project Details',
-    subtitle: 'A closer look at each selected project. The content below is temporary.',
+    title: 'Case Study',
+    subtitle: 'A closer look at the project, my contributions, the challenges I faced, and what I learned during development.',
     overviewTitle: 'Overview',
     roleTitle: 'My Role',
     techStackTitle: 'Tech Stack',

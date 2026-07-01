@@ -13,6 +13,11 @@ const props = defineProps<{
 }>()
 
 const description = computed(() => props.project.description[props.language])
+const technologies = computed(() =>
+  props.project.id === 'gemini-tts'
+    ? props.project.techStack.filter(technology => technology !== 'Gemini API')
+    : props.project.techStack,
+)
 
 const statusClass: Record<ProjectStatus, string> = {
   completed: 'border-line bg-elevated text-foreground',
@@ -31,13 +36,27 @@ const statusClass: Record<ProjectStatus, string> = {
     "
   >
     <div :class="reversed ? 'lg:order-2' : ''">
-      <ProjectPreview :variant="project.preview" />
+      <div
+        v-if="project.id === 'gemini-tts'"
+        class="relative flex aspect-[16/10] w-full items-center justify-center overflow-hidden rounded-xl border border-line bg-elevated"
+      >
+        <img
+          src="/projects/gemini-tts-1.png"
+          :alt="language === 'en' ? 'Gemini TTS main interface' : 'หน้าหลักของ Gemini TTS'"
+          class="size-full object-contain"
+        >
+      </div>
+      <ProjectPreview v-else :variant="project.preview" />
     </div>
 
     <div :class="reversed ? 'lg:order-1' : ''">
       <div class="flex flex-wrap items-center justify-between gap-3">
         <p class="text-xs font-semibold tracking-[0.12em] text-accent">
-          {{ labels.projectLabel }} {{ project.number }}
+          {{
+            project.id === 'gemini-tts'
+              ? 'BOTNOI INTERNSHIP'
+              : `${labels.projectLabel} ${project.number}`
+          }}
         </p>
         <span
           class="rounded-full border px-3 py-1 text-xs font-semibold"
@@ -61,7 +80,7 @@ const statusClass: Record<ProjectStatus, string> = {
 
       <ul class="mt-6 flex flex-wrap gap-2.5" role="list">
         <li
-          v-for="technology in project.techStack"
+          v-for="technology in technologies"
           :key="technology"
           class="cursor-default rounded-lg border border-line bg-elevated/70 px-3 py-1.5 text-sm font-medium leading-6 text-muted"
         >
@@ -71,7 +90,11 @@ const statusClass: Record<ProjectStatus, string> = {
 
       <div class="mt-7">
         <BaseButton :href="project.detailHref">
-          {{ labels.projectDetailsLabel }}
+          {{
+            project.id === 'gemini-tts'
+              ? (language === 'en' ? 'View Case Study' : 'ดูกรณีศึกษา')
+              : labels.projectDetailsLabel
+          }}
         </BaseButton>
       </div>
     </div>
